@@ -92,7 +92,7 @@ footer h2{margin-bottom:10px}
   <div class="yazi">
     <h1>Klasik Tavla</h1>
     <p>Bildiğiniz Türk tavlası, Android telefonunuzda. Rakibiniz yapay zeka, tahta hep hazır.</p>
-    <span class="magaza" id="magaza">Yakında Google Play'de</span>
+    <a class="magaza" href="https://play.google.com/store/apps/details?id=com.kaan.klasiktavla">Google Play'den indirin</a>
   </div>
 </header>
 
@@ -151,19 +151,5 @@ footer h2{margin-bottom:10px}
   </div>
 </footer>
 
-<script>
-{
-  // Oyun Google Play'de yayınlanınca aşağıdaki "false" yazısını "true" yapın.
-  const OYUN_YAYINDA = false;
-
-  if (OYUN_YAYINDA) {
-    const a = document.createElement('a');
-    a.className = 'magaza';
-    a.href = 'https://play.google.com/store/apps/details?id=com.kaan.klasiktavla';
-    a.textContent = "Google Play'den indirin";
-    document.getElementById('magaza').replaceWith(a);
-  }
-}
-</script>
 </body>
 </html>
